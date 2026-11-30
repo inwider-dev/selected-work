@@ -13,7 +13,9 @@ a:focus-visible { outline: 2px solid #225784; outline-offset: 5px; }
 .intro > .mono { color: var(--muted); margin-block: 0 1.15rem; }
 h1, h2, .index-title { font-family: var(--serif); font-weight: 400; }
 h1 { font-size: clamp(3.25rem, 11vw, 9rem); line-height: .94; letter-spacing: -.065em; margin: 0 0 1.4rem -.035em; }
-.lede { margin: 0; font-size: clamp(1rem, 2.3vw, 1.25rem); color: var(--muted); }
+.lede { max-width: 52ch; margin: 0; font-size: clamp(1rem, 2.3vw, 1.25rem); color: var(--muted); }
+.contact { display: inline-flex; align-items: center; gap: .4em; min-height: 44px; margin-top: .25rem; text-underline-offset: .25em; }
+.contact:hover { color: #225784; }
 .index { list-style: none; padding: 0; margin: 0 0 clamp(2.5rem, 5.5vw, 5rem); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .avelys { --tone: #b79e86; } .buke { --tone: #677553; } .kult-zero { --tone: #a4bd3c; } .wax-honey { --tone: #c79b8d; }
 .index a { display: flex; flex-direction: column; gap: .25rem; padding: .75rem 0; border-top: 2px solid var(--tone); text-decoration: none; }
