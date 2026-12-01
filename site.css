@@ -2,6 +2,6 @@
 
 .case-story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 32px;max-width:980px;margin:26px 0 0}
 .case-story>div{border-top:1px solid var(--line);padding-top:10px}
-.case-story dt{font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
+.case-story dt{font:600 12px/1.35 var(--mono);letter-spacing:.03em;text-transform:uppercase;color:var(--accent);margin-bottom:5px}
 .case-story dd{margin:0;max-width:57ch;font-size:16px;line-height:1.45}
 @media(max-width:680px){.case-story{grid-template-columns:minmax(0,1fr);gap:13px;margin-top:22px}}
